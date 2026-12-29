@@ -1,21 +1,19 @@
-# Olá! Eu sou o João Gabriel :smile: :books: :globe_with_meridians:
-__Desenvolvedor Backend Jr. Busco aplicar conhecimentos em Python, C#, APIs REST, manipulação de dados e automação para criar soluções eficientes, escaláveis e integradas.__
+# Olá, sou o João Gabriel 👋
 
-Aproveite e me encontre nas redes sociais:  
-[![badge linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaogrdasilva/)
+Trabalho com **automação de processos e melhoria contínua** em compras e logística. Gosto de começar pelo trabalho manual. Quando alguém precisa abrir dezenas de PDFs e copiar os mesmos campos para uma planilha, procuro automatizar a extração e deixar as exceções visíveis para quem faz a conferência.
 
-## :star: Tecnologias nas quais tenho maior conhecimento :star: ## 
+## Projetos em destaque
 
-| Badge | Descrição |
+| Projeto | O que faz |
 | --- | --- |
-| ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white) | Code |
-|![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![NuGet](https://img.shields.io/badge/nuget-%23004880.svg?style=for-the-badge&logo=nuget&logoColor=white)| FrameWork |
-| ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) | DataStorage |
+| [RPA de contratos](https://github.com/JoaoGRSilva/rpa-contratos) | Consulta contratos em lote no Contraktor, extrai dados dos PDFs e gera duas planilhas, uma com os dados e outra com o resultado de cada consulta. |
+| [Portal de fretes](https://github.com/JoaoGRSilva/Freight-Offer-Portal) | Reúne a negociação com transportadoras e o acompanhamento da confirmação no SAP. O [guia de demonstração](https://github.com/JoaoGRSilva/Freight-Offer-Portal/blob/main/DEMO.md) mostra como testar o portal com dados separados. |
+| [Conferência de entregas](https://github.com/JoaoGRSilva/pytesseract-test-usage) | Lê comprovantes em PDF ou imagem, identifica duplicatas e sinaliza pendências para revisão. |
 
-## :white_check_mark: Minhas estatísticas ##
+## Ferramentas que uso
 
-[![Card mostrando estatísticas do perfil](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=joaogrsilva&theme=solarized_dark)](#)
+- **Automação e documentos** · Python, Power Platform e Tesseract OCR
+- **Dados e relatórios** · Power Query, Excel, pandas e SQLite
+- **Backend** · Python, C# e APIs REST
 
-# Obrigado por visitar o meu perfil :wave:
-
-Meus principais projetos se encontram fixados a baixo!
+[Vamos conversar no LinkedIn](https://www.linkedin.com/in/joaogrdasilva/)
